@@ -9,7 +9,7 @@ Estilo B8 «Greek Mythology» separado del pack Stickman Video Director de kaome
 
 ## Antes de empezar
 - Lee [la guía B8](references/b8-greek-mythology.md), [el estándar aprobado](references/b8-approved-standard.md), [los controles de calidad](references/b8-visual-quality-gates.md) y [el flujo instalado](references/b8-installed-workflow.md). Para el motor de cámara y subtítulos: [guía de producción](references/b6-b8-cross-platform-production.md).
-- Requisitos: Node 20 o superior, Python 3.9 o superior con `pip install -r scripts/requirements-b8.txt`, y FFmpeg con libx264. Comprueba con `node scripts/autopilot.mjs doctor --style B8`.
+- Requisitos: Node 20 o superior, Python 3.9 o superior con `python -m pip install -r scripts/requirements-b8.txt`, y FFmpeg con libx264. Comprueba con `node scripts/autopilot.mjs doctor --style B8`.
 - Windows y Mac: el lanzador busca Python solo (`py -3`, `python3`, `python`, saltando el alias de la Tienda). Si aun así no lo encuentra, indica la ruta con la variable `B8_PYTHON`.
 
 ## El camino, en orden
