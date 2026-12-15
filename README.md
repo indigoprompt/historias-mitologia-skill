@@ -25,7 +25,7 @@ Claude la descarga, instala lo que falte (Node 20+, Python 3.9+, FFmpeg) y lo co
 ## Requisitos
 
 - Claude Code.
-- Windows y Mac. Probado de punta a punta en Windows; en Mac lo comprueba la prueba automática del repositorio (`.github/workflows/prueba.yml`) en cada cambio.
+- Windows y Mac. Probado de punta a punta en Windows; en Mac aún sin probar.
 - Voz gratis en cualquier ordenador. Va rápida con tarjeta NVIDIA de 8 GB o más; en Mac con chip Apple usa ese chip (velocidad aún sin medir); si no, usa el procesador y tarda más (2,5 s de voz en 18 s en nuestra prueba).
 
 ## Crédito
