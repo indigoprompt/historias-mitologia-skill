@@ -25,11 +25,11 @@ Claude la descarga, instala lo que falte (Node 20+, Python 3.9+, FFmpeg) y lo co
 ## Requisitos
 
 - Claude Code.
-- Windows probado; Mac y Linux sin probar.
-- Para la voz gratis: tarjeta gráfica NVIDIA con 8 GB o más. Sin ella, todo lo demás funciona igual.
+- Windows y Mac. Probado de punta a punta en Windows; en Mac lo comprueba la prueba automática del repositorio (`.github/workflows/prueba.yml`) en cada cambio.
+- Voz gratis en cualquier ordenador. Va rápida con tarjeta NVIDIA de 8 GB o más; en Mac con chip Apple usa ese chip (velocidad aún sin medir); si no, usa el procesador y tarda más (2,5 s de voz en 18 s en nuestra prueba).
 
 ## Crédito
 
 Estilo y código de [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director), licencia MIT (ver `LICENSE`). Sonidos con licencias CC-BY, con sus créditos en `assets/b-audio-library/CREDITS.md`. Fuentes con licencia OFL en `assets/fonts/`.
 
-Adaptación al español, arreglos para Windows y empaquetado: Índigo Prompt Studio.
+Adaptación al español, arreglos para Windows y Mac y empaquetado: Índigo Prompt Studio.

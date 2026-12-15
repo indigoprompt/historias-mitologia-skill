@@ -1,0 +1,26 @@
+name: Prueba en Windows y Mac
+on: [push, workflow_dispatch]
+jobs:
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: FedericoCarboni/setup-ffmpeg@v3
+      - run: pip install -r scripts/requirements-b8.txt
+      - run: node scripts/autopilot.mjs doctor --style B8
+      - run: node scripts/test-b8.mjs
+      - run: node scripts/autopilot.mjs demo --style B8 --output demo/midas.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: midas-${{ matrix.os }}
+          path: demo/midas.mp4

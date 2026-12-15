@@ -10,7 +10,7 @@ Estilo B8 «Greek Mythology» separado del pack Stickman Video Director de kaome
 ## Antes de empezar
 - Lee [la guía B8](references/b8-greek-mythology.md), [el estándar aprobado](references/b8-approved-standard.md), [los controles de calidad](references/b8-visual-quality-gates.md) y [el flujo instalado](references/b8-installed-workflow.md). Para el motor de cámara y subtítulos: [guía de producción](references/b6-b8-cross-platform-production.md).
 - Requisitos: Node 20 o superior, Python 3.9 o superior con `pip install -r scripts/requirements-b8.txt`, y FFmpeg con libx264. Comprueba con `node scripts/autopilot.mjs doctor --style B8`.
-- Windows: el lanzador busca Python solo (`py -3`, `python3`, `python`, saltando el alias de la Tienda). Si aun así no lo encuentra, indica la ruta con la variable `B8_PYTHON`.
+- Windows y Mac: el lanzador busca Python solo (`py -3`, `python3`, `python`, saltando el alias de la Tienda). Si aun así no lo encuentra, indica la ruta con la variable `B8_PYTHON`.
 
 ## El camino, en orden
 1. `node scripts/autopilot.mjs init /ruta/nueva-historia --style B8 --ratio 9:16` (o `16:9`). Crea el proyecto fuera de la skill.
@@ -23,7 +23,7 @@ Estilo B8 «Greek Mythology» separado del pack Stickman Video Director de kaome
 
 ## Sonido y voz
 - Biblioteca offline de efectos, transiciones y 6 músicas del estilo: `node scripts/audio-library.mjs recommend --style B8 --beat opening` ([biblioteca](references/b-audio-library.md), [sistema de sonido](references/autopilot-sound-system.md)). Créditos y licencias en `assets/b-audio-library/`.
-- Voz en español gratis y en local: `scripts/voz_qwen.py` (Qwen3-TTS). Necesita tarjeta gráfica NVIDIA con 8 GB o más (solo CUDA). Instrucciones de instalación dentro del script.
+- Voz en español gratis y en local: `scripts/voz_qwen.py` (Qwen3-TTS). Elige sola: tarjeta NVIDIA (CUDA), Mac con chip Apple (MPS) o procesador (más lento). Instrucciones de instalación para Windows y Mac dentro del script.
 
 ## Calidad
 - Controles de producción: [QA de producción](references/autopilot-production-qa.md) y [entrega completa](references/b-delivery-completeness.md).
