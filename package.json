@@ -1,0 +1,14 @@
+{
+  "name": "historias-mitologia-stickman",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Estilo B8 (mitología griega) separado de kaomei/stickman-video-director (MIT)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "doctor": "node scripts/autopilot.mjs doctor --style B8",
+    "test:b8": "node scripts/test-b8.mjs"
+  }
+}
